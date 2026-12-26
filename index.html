@@ -4,107 +4,296 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Food House</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Food House Restaurant</title>
+
+
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
-<body>
-    <header class="header">
-        <h2 class="logo">Food House</h2>
-        <nav class="navbar">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#menu">Menu</a>
-            <a href="#contact">Contact</a>
+<body class="bg-[#fffaf3] font-[Arial, sans-serif] text-[#333333]">
+
+    <header class="bg-[#e76f00]  px-10 py-5
+                   flex justify-between items-center">
+
+        <h2 class="text-white text-2xl font-bold">
+            Food House
+        </h2>
+
+        <nav class="flex gap-[30px]">
+            <a class="text-white decoration-none text-base" href="#home">Home</a>
+            <a class="text-white decoration-none text-base" href="#about">About</a>
+            <a class="text-white decoration-none text-base" href="#menu">Menu</a>
+            <a class="text-white decoration-none text-base" href="#contact">Contact</a>
         </nav>
+
     </header>
-    <section class="hero" id="home">
-        <div class="hero-content">
-            <h1>Welcome to Food House</h1>
-            <p>Enjoy delicious food made with love
-                and fresh ingredients.</p>
-            <a href="#menu" class="btn">Explore Menu</a>
-        </div>
-        <div class="hero-image">
-            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4" alt="Restaurant-image">
-        </div>
+    <section id="home" class="px-10 py-20 flex items-center justify-between ">
 
-    </section>
-    <section class="about" id="about">
-        <h3>About Us</h3>
-        <p> Food House is a friendly restaurant
-            offering fresh, delicious and affordable
-            meals for everyone.</p>
-    </section>
-    <section class="menu" id="menu">
-        <h2>Our Popular Menu</h2>
-        <div class="menu-container">
-            <div class="menu-card">
-                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd" alt="Burger-image">
-                <h3>Beef Burger</h3>
-                <p>৳250</p>
-            </div>
 
-            <div class="menu-card">
-                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="Chicken Pizza">
-                <h3>Chicken Pizza</h3>
-                <p>৳450</p>
-            </div>
-            <div class="menu-card">
-                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1" alt="Grilled Chicken">
-                <h3>Grilled Chicken</h3>
-                <p>৳350</p>
-            </div>
+        <div class="w-1/2">
+
+            <h1 class="text-5xl font-bold mb-3">
+                Welcome to Food House
+                </h2>
+
+                <p class="text-xl mb-5">
+                    Enjoy delicious food made with love and fresh ingredients.
+                </p>
+
+                <a href="#menu" class="inline-block bg-[#e76f00] text-white decoration-none
+                       px-6 py-3 rounded-md text-xl
+                       hover:bg-orange-700">
+                    Explore Menu
+                </a>
 
         </div>
-    </section>
-    <section class="price-list">
-        <h2>Food Price List</h2>
-        <table>
-            <thead>
-                <tr>
-                    <th>Food Name</th>
-                    <th>Category</th>
-                    <th>Price</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>Beef Burger</td>
-                    <td>Fast Food</td>
-                    <td>৳250</td>
-                </tr>
-                <tr>
-                    <td>Chicken Pizza</td>
-                    <td>Fast Food</td>
-                    <td>৳450</td>
-                </tr>
-                <tr>
-                    <td>Grilled Chicken</td>
-                    <td>Main Course</td>
-                    <td>৳350</td>
-                </tr>
-            </tbody>
-        </table>
-    </section>
-    <section class="contact" id="contact">
-        <h2>Contact Us</h2>
 
-        <form>
-            <label for="name">Your Name</label>
-            <input type="text" id="name" placeholder="Enter Your Name">
-            <label for="email">Your Email</label>
-            <input type="email" id="email" placeholder="Enter Your Email">
-            <label for="message">Your Message</label>
-            <textarea id="message" placeholder="Write Your Message"></textarea>
-            <button type="submit">Send Message</button>
+
+        <div class="w-1/2">
+
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4" alt="Food House Restaurant"
+                class="w-full h-[280px] object-cover rounded-xl">
+        </div>
+
+    </section>
+
+
+    <section id="about" class="bg-[#ffe8cc] text-center py-[45px] px-[30px]">
+
+        <h2 class="text-3xl font-bold mb-[15px]">
+            About Us
+        </h2>
+
+        <p class="text-xl  font-normal">
+            Food House is a friendly restaurant offering fresh,
+            delicious and affordable meals for everyone.
+        </p>
+
+    </section>
+
+
+
+    <section id="menu" class="px-8 py-10   text-center">
+
+        <h2 class="text-2xl font-bold text-center mb-6">
+            Our Popular Menu
+        </h2>
+
+
+        <div class="flex justify-center gap-[20px] mb-[20px]">
+
+
+            <div class="w-[400px] border-[1px]  border-[solid] border-[#ddd] p-[10px] bg-[white] rounded-[8px]">
+
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd" alt="Beef Burger"
+                    class="w-[100%] h-[160px] object-cover rounded-md">
+
+                <h3 class="font-bold text-center mt-3 mb-2">
+                    Beef Burger
+                </h3>
+
+                <p class="mt-[8px] font-normal text-center">
+                    Price: b250
+                </p>
+
+            </div>
+
+
+
+            <div class="w-[400px] border-[1px]  border-[solid] border-[#ddd] p-[10px] bg-[white] rounded-[8px]">
+
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="Chicken Pizza"
+                    class="w-[100%] h-[160px] object-cover rounded-md">
+
+                <h3 class="font-bold text-center mt-3 mb-2">
+                    Chicken Pizza
+                </h3>
+
+                <p class="mt-[8px] font-normal text-center">
+                    Price: b450
+                </p>
+
+            </div>
+
+
+
+            <div class="w-[400px] border-[1px]  border-[solid] border-[#ddd] p-[10px] bg-[white] rounded-[8px]">
+
+                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1" alt="Grilled Chicken"
+                    class="w-[100%] h-[160px] object-cover rounded-md">
+
+                <h3 class="font-bold text-center mt-3 mb-2">
+                    Grilled Chicken
+                </h3>
+
+                <p class="mt-[8px] font-normal text-center">
+                    Price: b350
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="text-center scroll-p-[30px] scroll-p-[6%]">
+
+        <h2 class="text-2xl font-bold text-center mb-6">
+            Food Price List
+        </h2>
+
+        <div class="max-w-4xl mx-auto overflow-x-auto mb-[30px]">
+
+            <table class="w-[100%] border-collapse text-center text-sm">
+
+
+                <thead class="bg-[#e87500] text-white">
+
+                    <tr>
+                        <th class="border-[1px]  border-[solid] border-[#ddd] p-[10px]  text-center">
+                            Food Name
+                        </th>
+
+                        <th class="border-[1px]  border-[solid] border-[#ddd] p-[10px]  text-center">
+                            Category
+                        </th>
+
+                        <th class="border-[1px]  border-[solid] border-[#ddd] p-[10px]  text-center">
+                            Price
+                        </th>
+                    </tr>
+
+                </thead>
+
+
+
+                <tbody class="bg-white">
+
+                    <tr>
+                        <td class="border border-gray-300 p-[16px] p-[12px]">
+                            Beef Burger
+                        </td>
+
+                        <td class="border border-gray-300 p-[16px] p-[12px]">
+                            Fast Food
+                        </td>
+
+                        <td class="border border-gray-300 p-[16px] p-[12px]">
+                            b250
+                        </td>
+                    </tr>
+
+
+                    <tr>
+                        <td class="border border-gray-300 p-[16px] p-[12px]">
+                            Chicken Pizza
+                        </td>
+
+                        <td class="border border-gray-300 p-[16px] p-[12px]">
+                            Fast Food
+                        </td>
+
+                        <td class="border border-gray-300 p-[16px] p-[12px]">
+                            b450
+                        </td>
+                    </tr>
+
+
+                    <tr>
+                        <td class="border border-gray-300 p-[16px] p-[12px]">
+                            Grilled Chicken
+                        </td>
+
+                        <td class="border border-gray-300 p-[16px] p-[12px]">
+                            Main Course
+                        </td>
+
+                        <td class="border border-gray-300 p-[16px] p-[12px]">
+                            b350
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+    <section id="contact" class="bg-[#ffebd0] py-[30px] px-[1%]">
+
+        <h2 class="text-2xl font-bold text-center mb-[20px]">
+            Contact Us
+        </h2>
+
+        <form class=" w-[85%] max-w-lg  mx-auto">
+
+
+            <div class="block mb-[5px]">
+
+                <label for="text" class="block text-sm mb-[3px]">
+                    Your Name
+                </label>
+
+                <input type="text" placeholder="Enter your name" class="w-[100%] border border-gray-300
+                           p-[10px] text-sm outline-none
+                           focus:border-orange-500">
+
+            </div>
+
+
+
+            <div for="email" class="block mb-[5px]">
+
+                <label class="block text-sm mb-[3px]">
+                    Your Email
+                </label>
+
+                <input type="email" placeholder="Enter your email" class="w-[100%] border border-gray-300
+                           p-[10px] text-sm outline-none
+                           focus:border-orange-500">
+
+            </div>
+
+
+
+            <div for="message" class="block mb-[5px]">
+
+                <label for="message" class="block text-sm mb-[3px]">
+                    Your Message
+                </label>
+                <textarea id="message" name="message" rows="4" placeholder="Write your message" class="w-[100%] border border-gray-300
+                           p-[10px] text-sm outline-none
+                           focus:border-orange-500">
+            </textarea>
+
+            </div>
+
+
+
+            <button type="submit" class="bg-[#e87500] text-white
+                       px-[15px] py-[12px] border-none cursor-pointer text-xs
+                       hover:bg-orange-700">
+
+                Send Message
+
+            </button>
+
         </form>
 
     </section>
-    <footer class="footer" id="contact">
-        <p>&copy 2026 Food House Restaurant.All rights Reserved.</p>
-    </footer>
 
+
+    <footer class="bg-[#333333] text-white p-[4px]  ">
+
+        <p class="text-sm    text-center  p-[15px]  font-normal">
+            &copy; 2026 Food House Restaurant.
+            All rights reserved.
+        </p>
+
+    </footer>
 
 </body>
 
